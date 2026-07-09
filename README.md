@@ -1,6 +1,6 @@
-# AI Shield
+# Chatbot Paste Checker
 
-AI Shield is a local-only Chrome extension MVP that warns before sensitive information is submitted into AI assistants or other text boxes.
+Paste Checker is a local-only Chrome extension MVP that warns before sensitive information is submitted into AI assistants or other text boxes.
 
 ## Version 1 Scope
 
@@ -19,3 +19,5 @@ AI Shield is a local-only Chrome extension MVP that warns before sensitive infor
 ## Notes
 
 The MVP is build-free so it can be loaded immediately. A TypeScript/React build can be added in a later version without changing the core detector behavior.
+Currently on V1 therefore credit cards, JWTs, AWS keys, Google API keys, private keys, API-token-like strings may not be accurate 
+Next step is to improve detection accuracy for existing and upcoming features
