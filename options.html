@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Shield Settings</title>
+    <link rel="stylesheet" href="src/ui.css">
+  </head>
+  <body>
+    <main class="settings">
+      <header>
+        <h1>AI Shield Settings</h1>
+        <p>Choose what the local detector should warn about.</p>
+      </header>
+
+      <label class="switch-row">
+        <span>
+          <strong>Protection</strong>
+          <small>Warn before sensitive text is submitted.</small>
+        </span>
+        <input id="enabled" type="checkbox">
+      </label>
+
+      <section class="settings-card">
+        <h2>Detection Categories</h2>
+        <div id="categoryList" class="category-list"></div>
+      </section>
+
+      <section class="settings-card test-card">
+        <h2>Detector Test</h2>
+        <textarea id="testInput" rows="5" spellcheck="false" placeholder="Paste sample text here"></textarea>
+        <button id="runTest" class="primary-button" type="button">Scan sample</button>
+        <div id="testResult" class="test-result" role="status"></div>
+      </section>
+
+      <p id="saveState" class="save-state" role="status"></p>
+    </main>
+    <script src="src/detector.js"></script>
+    <script src="src/storage.js"></script>
+    <script src="src/options.js"></script>
+  </body>
+</html>

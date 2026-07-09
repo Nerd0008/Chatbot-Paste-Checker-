@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "AI Shield",
+  "description": "Local-only sensitive data warnings before pasting into AI assistants.",
+  "version": "0.1.0",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "AI Shield"
+  },
+  "options_page": "options.html",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+  "email.js",
+  "password.js",
+  "src/detector.js",
+  "src/storage.js",
+  "src/content.js"
+],
+      "css": [
+        "src/content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

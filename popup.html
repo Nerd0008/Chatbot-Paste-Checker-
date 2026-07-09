@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Shield</title>
+    <link rel="stylesheet" href="src/ui.css">
+  </head>
+  <body class="popup-shell">
+    <main class="popup">
+      <header class="popup__header">
+        <div>
+          <h1>AI Shield</h1>
+          <p>Local sensitive-data warnings</p>
+        </div>
+        <span class="status-pill" id="statusText">On</span>
+      </header>
+
+      <section class="stat-grid" aria-label="Detection counters">
+        <div>
+          <span id="secretsCount">0</span>
+          <small>Secrets</small>
+        </div>
+        <div>
+          <span id="piiCount">0</span>
+          <small>PII</small>
+        </div>
+        <div>
+          <span id="passwordCount">0</span>
+          <small>Passwords</small>
+        </div>
+      </section>
+
+      <button id="toggleEnabled" class="primary-button" type="button">Disable protection</button>
+      <button id="openOptions" class="secondary-button" type="button">Settings</button>
+    </main>
+    <script src="src/storage.js"></script>
+    <script src="src/popup.js"></script>
+  </body>
+</html>

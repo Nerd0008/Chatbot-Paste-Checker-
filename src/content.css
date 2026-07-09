@@ -1,0 +1,72 @@
+.ai-shield-overlay {
+  align-items: center;
+  background: rgba(12, 18, 24, 0.58);
+  box-sizing: border-box;
+  display: flex;
+  inset: 0;
+  justify-content: center;
+  padding: 24px;
+  position: fixed;
+  z-index: 2147483647;
+}
+
+.ai-shield-dialog {
+  background: #fff;
+  border: 1px solid #cfd6dd;
+  border-radius: 8px;
+  box-shadow: 0 18px 70px rgba(0, 0, 0, 0.28);
+  color: #17202a;
+  font-family: Arial, sans-serif;
+  max-width: 420px;
+  padding: 22px;
+  width: min(420px, 100%);
+}
+
+.ai-shield-dialog h2 {
+  font-size: 20px;
+  line-height: 1.25;
+  margin: 0 0 10px;
+}
+
+.ai-shield-dialog p {
+  font-size: 14px;
+  line-height: 1.45;
+  margin: 0 0 14px;
+}
+
+.ai-shield-dialog ul {
+  margin: 0 0 20px 20px;
+  padding: 0;
+}
+
+.ai-shield-dialog li {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 4px 0;
+}
+
+.ai-shield-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+.ai-shield-button {
+  border-radius: 6px;
+  cursor: pointer;
+  font: 600 14px Arial, sans-serif;
+  min-height: 36px;
+  padding: 0 14px;
+}
+
+.ai-shield-button--secondary {
+  background: #fff;
+  border: 1px solid #aeb8c2;
+  color: #1f2933;
+}
+
+.ai-shield-button--primary {
+  background: #146c94;
+  border: 1px solid #146c94;
+  color: #fff;
+}
